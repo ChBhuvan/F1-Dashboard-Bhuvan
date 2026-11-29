@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T09:51:35.395026+00:00",
+  "updated_at": "2026-11-29T23:32:40.534713+00:00",
   "season": 2026,
   "drivers": [
     {
@@ -9,8 +9,8 @@
       "full_name": "Andrea Kimi Antonelli",
       "driver_id": "antonelli",
       "team": "Mercedes",
-      "pts": 402,
-      "wins": 9,
+      "pts": 427,
+      "wins": 10,
       "nat": "Italian"
     },
     {
@@ -20,30 +20,30 @@
       "full_name": "Max Verstappen",
       "driver_id": "max_verstappen",
       "team": "Red Bull",
-      "pts": 304,
+      "pts": 316,
       "wins": 4,
       "nat": "Dutch"
     },
     {
       "pos": 3,
-      "code": "HAM",
-      "name": "L. Hamilton",
-      "full_name": "Lewis Hamilton",
-      "driver_id": "hamilton",
-      "team": "Ferrari",
-      "pts": 267,
-      "wins": 1,
-      "nat": "British"
-    },
-    {
-      "pos": 4,
       "code": "RUS",
       "name": "G. Russell",
       "full_name": "George Russell",
       "driver_id": "russell",
       "team": "Mercedes",
-      "pts": 264,
+      "pts": 282,
       "wins": 3,
+      "nat": "British"
+    },
+    {
+      "pos": 4,
+      "code": "HAM",
+      "name": "L. Hamilton",
+      "full_name": "Lewis Hamilton",
+      "driver_id": "hamilton",
+      "team": "Ferrari",
+      "pts": 275,
+      "wins": 1,
       "nat": "British"
     },
     {
@@ -53,7 +53,7 @@
       "full_name": "Lando Norris",
       "driver_id": "norris",
       "team": "McLaren",
-      "pts": 264,
+      "pts": 274,
       "wins": 3,
       "nat": "British"
     },
@@ -64,7 +64,7 @@
       "full_name": "Charles Leclerc",
       "driver_id": "leclerc",
       "team": "Ferrari",
-      "pts": 250,
+      "pts": 256,
       "wins": 1,
       "nat": "Monegasque"
     },
@@ -75,7 +75,7 @@
       "full_name": "Oscar Piastri",
       "driver_id": "piastri",
       "team": "McLaren",
-      "pts": 167,
+      "pts": 182,
       "wins": 0,
       "nat": "Australian"
     },
@@ -86,7 +86,7 @@
       "full_name": "Isack Hadjar",
       "driver_id": "hadjar",
       "team": "Red Bull",
-      "pts": 122,
+      "pts": 126,
       "wins": 0,
       "nat": "French"
     },
@@ -97,7 +97,7 @@
       "full_name": "Liam Lawson",
       "driver_id": "lawson",
       "team": "Racing Bulls",
-      "pts": 89,
+      "pts": 91,
       "wins": 0,
       "nat": "New Zealander"
     },
@@ -152,7 +152,7 @@
       "full_name": "Gabriel Bortoleto",
       "driver_id": "bortoleto",
       "team": "Audi",
-      "pts": 14,
+      "pts": 15,
       "wins": 0,
       "nat": "Brazilian"
     },
@@ -282,8 +282,8 @@
     {
       "pos": 1,
       "name": "Mercedes",
-      "pts": 666,
-      "wins": 12,
+      "pts": 709,
+      "wins": 13,
       "bar_pct": 100.0,
       "nat": "German",
       "pu": "Mercedes PU"
@@ -291,36 +291,36 @@
     {
       "pos": 2,
       "name": "Ferrari",
-      "pts": 517,
+      "pts": 531,
       "wins": 2,
-      "bar_pct": 77.6,
+      "bar_pct": 74.9,
       "nat": "Italian",
       "pu": "Ferrari PU"
     },
     {
       "pos": 3,
       "name": "Red Bull",
-      "pts": 440,
+      "pts": 456,
       "wins": 4,
-      "bar_pct": 66.1,
+      "bar_pct": 64.3,
       "nat": "Austrian",
       "pu": "Red Bull Ford"
     },
     {
       "pos": 4,
       "name": "McLaren",
-      "pts": 431,
+      "pts": 456,
       "wins": 3,
-      "bar_pct": 64.7,
+      "bar_pct": 64.3,
       "nat": "British",
       "pu": "Mercedes PU"
     },
     {
       "pos": 5,
       "name": "Racing Bulls",
-      "pts": 114,
+      "pts": 116,
       "wins": 0,
-      "bar_pct": 17.1,
+      "bar_pct": 16.4,
       "nat": "Italian",
       "pu": "Red Bull Ford"
     },
@@ -329,7 +329,7 @@
       "name": "Alpine",
       "pts": 87,
       "wins": 0,
-      "bar_pct": 13.1,
+      "bar_pct": 12.3,
       "nat": "French",
       "pu": "Mercedes PU"
     },
@@ -338,16 +338,16 @@
       "name": "Haas",
       "pts": 31,
       "wins": 0,
-      "bar_pct": 4.7,
+      "bar_pct": 4.4,
       "nat": "American",
       "pu": "Ferrari PU"
     },
     {
       "pos": 8,
       "name": "Audi",
-      "pts": 28,
+      "pts": 29,
       "wins": 0,
-      "bar_pct": 4.2,
+      "bar_pct": 4.1,
       "nat": "German",
       "pu": "Audi PU"
     },
@@ -356,7 +356,7 @@
       "name": "Williams",
       "pts": 16,
       "wins": 0,
-      "bar_pct": 2.4,
+      "bar_pct": 2.3,
       "nat": "British",
       "pu": "Mercedes PU"
     },
@@ -365,7 +365,7 @@
       "name": "Aston Martin",
       "pts": 7,
       "wins": 0,
-      "bar_pct": 1.1,
+      "bar_pct": 1.0,
       "nat": "British",
       "pu": "Honda PU"
     },
@@ -380,44 +380,44 @@
     }
   ],
   "last_race": {
-    "name": "Las Vegas Grand Prix",
-    "circuit": "Las Vegas Strip Street Circuit",
-    "round": 21,
-    "date": "2026-11-22",
+    "name": "Qatar Grand Prix",
+    "circuit": "Lusail International Circuit",
+    "round": 22,
+    "date": "2026-11-29",
     "event_type": "Race",
     "podium": [
       {
         "pos": 1,
-        "name": "Max Verstappen",
-        "team": "Red Bull",
-        "time": "1:27:39.624"
+        "name": "Andrea Kimi Antonelli",
+        "team": "Mercedes",
+        "time": "1:23:58.209"
       },
       {
         "pos": 2,
-        "name": "Lando Norris",
-        "team": "McLaren",
-        "time": "+0.639"
+        "name": "George Russell",
+        "team": "Mercedes",
+        "time": "+31.476"
       },
       {
         "pos": 3,
         "name": "Oscar Piastri",
         "team": "McLaren",
-        "time": "+1.529"
+        "time": "+33.017"
       }
     ],
     "fastest_lap": {
-      "driver": "Lawson",
-      "time": "1:35.591"
+      "driver": "Antonelli",
+      "time": "1:25.407"
     }
   },
   "next_race": {
-    "name": "Qatar Grand Prix",
-    "circuit": "Lusail International Circuit",
-    "location": "Lusail",
-    "country": "Qatar",
-    "round": 22,
-    "date": "2026-11-29",
-    "datetime": "2026-11-29T16:00:00+00:00"
+    "name": "Abu Dhabi Grand Prix",
+    "circuit": "Yas Marina Circuit",
+    "location": "Abu Dhabi",
+    "country": "UAE",
+    "round": 23,
+    "date": "2026-12-06",
+    "datetime": "2026-12-06T13:00:00+00:00"
   },
   "calendar": [
     {
@@ -616,7 +616,7 @@
       "country": "Qatar",
       "date": "2026-11-29",
       "status": "upcoming",
-      "winner": ""
+      "winner": "A. Antonelli"
     },
     {
       "round": 23,
@@ -630,32 +630,32 @@
   ],
   "news": [
     {
+      "headline": "Antonelli wins Qatar GP as car damage denies Russell - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNYWwxVDVJemlrcUZ0aDlISHA5Z1VDUGNxdnk3NXFVZjdwaTdQamdFaGJ4SWZybGpoZHRwYVdPWmp6bnNCSFBBdjdHT1k3Unl2dzlFdUJxY3dfcno5UWV1dUw2aG1sZS1xRXFBTnY1bGNKSC0zWVc1Si1vSVBSaUFnV0E0NXNGa0JVMkE3MVhEck0yd1BNYi1HYjVUV1lwekUyWkt2SlBCc0M3NWxxTDBfMUYtMGtleGlLX0ZWcXFPTU5pRmllUlJ0b0o2ZWJIR1hyckpZTUs0NFNBMi1HNk1KbFZvc3A5N01SMzVhZFQ2VFRlamRzY0E?oc=5"
+    },
+    {
       "headline": "F1 2026 Qatar GP starting grid after two penalties - The Race",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYTRPa3c5ckpVMFlhSlFNMmp1d1k3RVJBVmkwZUs1OUY3aFdSRElpaV9YUkRJZUVoUmtfSzI3c2d5c2JNc3JaQ2FtdmJMZjhXUFBXd2wxUlFkQnc3UW0tYnBBYkc5ak8zYTd6Y2VNMDEzWjZnN05BLThpcGFhQzh2R1JqLWhLa2ZtWWlpazN1Yw?oc=5"
     },
     {
-      "headline": "\u2018There is something not working\u2019 \u2013 Leclerc explains the \u2018problem\u2019 that impacted his Qatar Qualifying - Formula 1",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxObXBNeEl5QTdYTzJYbF9TNUVURlQwZDMxbFY5Vk5RRkpXSVkweUhzUzhtaXpyVTZyOGpzaXl1R0JTd1hfZU8zQjJneWFtMk9FeWo2alYzdFNIak5BUVhadVRDdktrTC03aXJrZnVXV09TYVhzS1NwQWNaTlZkdlJROVNiQnhKc1BBNTFMNmtObno2UHlzUTZKaXFLNmJkbEhjQUUycF9HLTd5NG1IVkdJZFZseldBWjlCQmRoajJOaW5YbG5WYUhrekFZOVhsTm1zOWx2SzRMRE9GblJlbFF3cTk4eUdCS1d6U1dpazJ6NkJzUQ?oc=5"
+      "headline": "What are the tyre strategy options for the Qatar Grand Prix? - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOU0lzUEJYa3h0Rlc0c1Baa2l1Uk5kb3o0T3hkRkNvZEFRM0ZRbUlFN0tYWGtYN0tMRjMwSnFobnFuaURTQk9ycU82d0dfUWx1NHBvUmx0cmFod2owYXo0bXJFVl9KSmRNaVFuNEE4NE9ZU0xMV1VEa1dKelBXbmh6VmpQSGg1MXNzS1pEcS0yWTZSd2dQMFFXUjFBMDAxUzJPTXZoZ256WGVfcGRreEFRTjBRUGNZWjBpZW5aSDNaRGl0Z2dtSmc?oc=5"
     },
     {
-      "headline": "F1 Qatar GP: Antonelli takes clean sweep of top spot in practice - Autosport",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBNLUpYczlhNlJnbDJ2NVlFZzZtcTlGRzBVSm00NzRRdUFLcV85cUlMaFZZdUhXMDhab0NYQlU3X3JrT0dxSUJMUklxZkFxYmNFcjI3TVlvWHd2QmlkbnpsajR3bHB4V1ppdU8yRUZ0WjJyYkE1?oc=5"
-    },
-    {
-      "headline": "Russell seizes pole in Qatar ahead of Antonelli and Norris - Formula 1",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOHEyWXVDdjZ3NWVKT2lQcnhLajZfeUpCaEpnZUQteFoxSHNJLWNmd1RLUERlWWhwakVRbUJSbTNDTWhneVlQaU1odko3Yl9xby1sU3lyMk11WkdiZS1sZWl1OEtqc0wwRjRucnFseVpDWUlmRkdJWFg0ZWE3WndRSV9zQ2xVTjV4aFZ2aExNMF82eWRrQ0FRZE0zVG5tWmtLb290LUNGdnNiRldzREpCcGk4T2dCd2pXMVIzUjVrWFcxUkR2ek1QWkp1Q1p3Z0MxT0NRRjQtaTdXQ2Q3QUE?oc=5"
+      "headline": "'It definitely hurt my pace' \u2013 Verstappen and Hadjar detail damage caused to Red Bull cars in Qatar GP - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOWXhOZXN4aG9kbmRRZXdCVVFvZUwzLW44SjMzaVJCMDBaMTZUWmlfaENEUmhnR2lqZmZzbmlabnR3RDFKMkZ6RVlMbWdtNmdGZTEzNTd5YjRuellOQnhlQmZHcUkwMHh2VGpkQlpaQTRyVmlwS1BSTTBnU1o4NzZaMGY1ZGtqUkZnTlM0eDdqelVZdXloZkVvdWtWYktQNkd1Qmg5MkYzS0ZvNExnTGR5am5CLVlJT2tnRkVUSWdGaVNhMENXeDBSRWFOWkxIbjJacjNHMWtHM0lvLWU1amZxQm5IRlp0YWl5QURjMTNBTk1nLUo5LVVF?oc=5"
     }
   ],
   "stats": {
-    "champ_gap": 98,
+    "champ_gap": 111,
     "champ_leader": "A. Antonelli",
     "champ_runner_up": "M. Verstappen",
-    "fastest_lap": "1:35.591",
-    "fastest_lap_driver": "Lawson",
-    "quali_gap": "+0.258s",
-    "quali_pole": "A. Antonelli",
-    "quali_p2": "M. Verstappen",
-    "quali_race": "Las Vegas GP"
+    "fastest_lap": "1:25.407",
+    "fastest_lap_driver": "Antonelli",
+    "quali_gap": "\u2014",
+    "quali_pole": "\u2014",
+    "quali_p2": "\u2014",
+    "quali_race": "\u2014"
   },
   "strategies": [
     {
@@ -6289,844 +6289,6 @@
             {
               "lap": 40,
               "duration": 22.786
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "session_key": 11315,
-      "meeting_key": 1288,
-      "name": "Austrian GP \u00b7 2026",
-      "date": "2026-06-28",
-      "total_laps": 71,
-      "fastest_stop": {
-        "driver": 16,
-        "lap": 37,
-        "duration": 21.02,
-        "code": "LEC"
-      },
-      "drivers": [
-        {
-          "driver_number": 23,
-          "code": "ALB",
-          "name": "Albon",
-          "team": "Williams",
-          "stints": [
-            {
-              "stint": 1,
-              "compound": "MEDIUM",
-              "lap_start": 1,
-              "lap_end": 18,
-              "fresh": true
-            },
-            {
-              "stint": 2,
-              "compound": "MEDIUM",
-              "lap_start": 19,
-              "lap_end": 37,
-              "fresh": true
-            },
-            {
-              "stint": 3,
-              "compound": "HARD",
-              "lap_start": 38,
-              "lap_end": 69,
-              "fresh": true
-            }
-          ],
-          "pits": [
-            {
-              "lap": 18,
-              "duration": 21.2
-            },
-            {
-              "lap": 37,
-              "duration": 21.2
-            }
-          ]
-        },
-        {
-          "driver_number": 14,
-          "code": "ALO",
-          "name": "Alonso",
-          "team": "Aston Martin",
-          "stints": [
-            {
-              "stint": 1,
-              "compound": "MEDIUM",
-              "lap_start": 1,
-              "lap_end": 24,
-              "fresh": true
-            },
-            {
-              "stint": 2,
-              "compound": "SOFT",
-              "lap_start": 25,
-              "lap_end": 49,
-              "fresh": true
-            },
-            {
-              "stint": 3,
-              "compound": "SOFT",
-              "lap_start": 50,
-              "lap_end": 68,
-              "fresh": true
-            }
-          ],
-          "pits": [
-            {
-              "lap": 24,
-              "duration": 22.3
-            },
-            {
-              "lap": 49,
-              "duration": 28.7
-            }
-          ]
-        },
-        {
-          "driver_number": 12,
-          "code": "ANT",
-          "name": "Antonelli",
-          "team": "Mercedes",
-          "stints": [
-            {
-              "stint": 1,
-              "compound": "MEDIUM",
-              "lap_start": 1,
-              "lap_end": 24,
-              "fresh": true
-            },
-            {
-              "stint": 2,
-              "compound": "HARD",
-              "lap_start": 25,
-              "lap_end": 51,
-              "fresh": true
-            },
-            {
-              "stint": 3,
-              "compound": "HARD",
-              "lap_start": 52,
-              "lap_end": 71,
-              "fresh": true
-            }
-          ],
-          "pits": [
-            {
-              "lap": 24,
-              "duration": 21.413
-            },
-            {
-              "lap": 51,
-              "duration": 21.502
-            }
-          ]
-        },
-        {
-          "driver_number": 87,
-          "code": "BEA",
-          "name": "Bearman",
-          "team": "Haas F1 Team",
-          "stints": [
-            {
-              "stint": 1,
-              "compound": "MEDIUM",
-              "lap_start": 1,
-              "lap_end": 24,
-              "fresh": true
-            },
-            {
-              "stint": 2,
-              "compound": "HARD",
-              "lap_start": 25,
-              "lap_end": 45,
-              "fresh": true
-            },
-            {
-              "stint": 3,
-              "compound": "MEDIUM",
-              "lap_start": 46,
-              "lap_end": 70,
-              "fresh": true
-            }
-          ],
-          "pits": [
-            {
-              "lap": 24,
-              "duration": 21.593
-            },
-            {
-              "lap": 45,
-              "duration": 22.044
-            }
-          ]
-        },
-        {
-          "driver_number": 5,
-          "code": "BOR",
-          "name": "Bortoleto",
-          "team": "Audi",
-          "stints": [
-            {
-              "stint": 1,
-              "compound": "SOFT",
-              "lap_start": 1,
-              "lap_end": 17,
-              "fresh": true
-            },
-            {
-              "stint": 2,
-              "compound": "MEDIUM",
-              "lap_start": 18,
-              "lap_end": 44,
-              "fresh": true
-            },
-            {
-              "stint": 3,
-              "compound": "HARD",
-              "lap_start": 45,
-              "lap_end": 70,
-              "fresh": true
-            }
-          ],
-          "pits": [
-            {
-              "lap": 17,
-              "duration": 22.605
-            },
-            {
-              "lap": 44,
-              "duration": 21.877
-            }
-          ]
-        },
-        {
-          "driver_number": 77,
-          "code": "BOT",
-          "name": "Bottas",
-          "team": "Cadillac",
-          "stints": [
-            {
-              "stint": 1,
-              "compound": "MEDIUM",
-              "lap_start": 1,
-              "lap_end": 2,
-              "fresh": true
-            }
-          ],
-          "pits": []
-        },
-        {
-          "driver_number": 43,
-          "code": "COL",
-          "name": "Colapinto",
-          "team": "Alpine",
-          "stints": [
-            {
-              "stint": 1,
-              "compound": "MEDIUM",
-              "lap_start": 1,
-              "lap_end": 20,
-              "fresh": true
-            },
-            {
-              "stint": 2,
-              "compound": "HARD",
-              "lap_start": 21,
-              "lap_end": 46,
-              "fresh": true
-            },
-            {
-              "stint": 3,
-              "compound": "MEDIUM",
-              "lap_start": 47,
-              "lap_end": 70,
-              "fresh": true
-            }
-          ],
-          "pits": [
-            {
-              "lap": 20,
-              "duration": 21.561
-            },
-            {
-              "lap": 46,
-              "duration": 21.446
-            }
-          ]
-        },
-        {
-          "driver_number": 10,
-          "code": "GAS",
-          "name": "Gasly",
-          "team": "Alpine",
-          "stints": [
-            {
-              "stint": 1,
-              "compound": "MEDIUM",
-              "lap_start": 1,
-              "lap_end": 13,
-              "fresh": true
-            },
-            {
-              "stint": 2,
-              "compound": "HARD",
-              "lap_start": 14,
-              "lap_end": 38,
-              "fresh": true
-            },
-            {
-              "stint": 3,
-              "compound": "MEDIUM",
-              "lap_start": 39,
-              "lap_end": 51,
-              "fresh": true
-            },
-            {
-              "stint": 4,
-              "compound": "SOFT",
-              "lap_start": 52,
-              "lap_end": 70,
-              "fresh": true
-            }
-          ],
-          "pits": [
-            {
-              "lap": 13,
-              "duration": 21.6
-            },
-            {
-              "lap": 38,
-              "duration": 21.212
-            },
-            {
-              "lap": 51,
-              "duration": 21.58
-            }
-          ]
-        },
-        {
-          "driver_number": 6,
-          "code": "HAD",
-          "name": "Hadjar",
-          "team": "Red Bull Racing",
-          "stints": [
-            {
-              "stint": 1,
-              "compound": "MEDIUM",
-              "lap_start": 1,
-              "lap_end": 18,
-              "fresh": true
-            },
-            {
-              "stint": 2,
-              "compound": "MEDIUM",
-              "lap_start": 19,
-              "lap_end": 40,
-              "fresh": true
-            },
-            {
-              "stint": 3,
-              "compound": "HARD",
-              "lap_start": 41,
-              "lap_end": 71,
-              "fresh": true
-            }
-          ],
-          "pits": [
-            {
-              "lap": 18,
-              "duration": 21.77
-            },
-            {
-              "lap": 40,
-              "duration": 21.268
-            }
-          ]
-        },
-        {
-          "driver_number": 44,
-          "code": "HAM",
-          "name": "Hamilton",
-          "team": "Ferrari",
-          "stints": [
-            {
-              "stint": 1,
-              "compound": "MEDIUM",
-              "lap_start": 1,
-              "lap_end": 12,
-              "fresh": true
-            },
-            {
-              "stint": 2,
-              "compound": "HARD",
-              "lap_start": 13,
-              "lap_end": 25,
-              "fresh": true
-            },
-            {
-              "stint": 3,
-              "compound": "SOFT",
-              "lap_start": 26,
-              "lap_end": 42,
-              "fresh": false
-            },
-            {
-              "stint": 4,
-              "compound": "HARD",
-              "lap_start": 43,
-              "lap_end": 71,
-              "fresh": true
-            }
-          ],
-          "pits": [
-            {
-              "lap": 12,
-              "duration": 21.369
-            },
-            {
-              "lap": 25,
-              "duration": 21.25
-            },
-            {
-              "lap": 42,
-              "duration": 21.267
-            }
-          ]
-        },
-        {
-          "driver_number": 27,
-          "code": "HUL",
-          "name": "Hulkenberg",
-          "team": "Audi",
-          "stints": [
-            {
-              "stint": 1,
-              "compound": "MEDIUM",
-              "lap_start": 1,
-              "lap_end": 21,
-              "fresh": true
-            },
-            {
-              "stint": 2,
-              "compound": "MEDIUM",
-              "lap_start": 22,
-              "lap_end": 45,
-              "fresh": true
-            },
-            {
-              "stint": 3,
-              "compound": "HARD",
-              "lap_start": 46,
-              "lap_end": 70,
-              "fresh": true
-            }
-          ],
-          "pits": [
-            {
-              "lap": 21,
-              "duration": 21.585
-            },
-            {
-              "lap": 45,
-              "duration": 22.591
-            }
-          ]
-        },
-        {
-          "driver_number": 30,
-          "code": "LAW",
-          "name": "Lawson",
-          "team": "Racing Bulls",
-          "stints": [
-            {
-              "stint": 1,
-              "compound": "MEDIUM",
-              "lap_start": 1,
-              "lap_end": 19,
-              "fresh": true
-            },
-            {
-              "stint": 2,
-              "compound": "HARD",
-              "lap_start": 20,
-              "lap_end": 45,
-              "fresh": true
-            },
-            {
-              "stint": 3,
-              "compound": "MEDIUM",
-              "lap_start": 46,
-              "lap_end": 70,
-              "fresh": true
-            }
-          ],
-          "pits": [
-            {
-              "lap": 19,
-              "duration": 22.022
-            },
-            {
-              "lap": 45,
-              "duration": 21.545
-            }
-          ]
-        },
-        {
-          "driver_number": 16,
-          "code": "LEC",
-          "name": "Leclerc",
-          "team": "Ferrari",
-          "stints": [
-            {
-              "stint": 1,
-              "compound": "MEDIUM",
-              "lap_start": 1,
-              "lap_end": 13,
-              "fresh": true
-            },
-            {
-              "stint": 2,
-              "compound": "HARD",
-              "lap_start": 14,
-              "lap_end": 37,
-              "fresh": true
-            },
-            {
-              "stint": 3,
-              "compound": "HARD",
-              "lap_start": 38,
-              "lap_end": 59,
-              "fresh": true
-            },
-            {
-              "stint": 4,
-              "compound": "SOFT",
-              "lap_start": 60,
-              "lap_end": 71,
-              "fresh": false
-            }
-          ],
-          "pits": [
-            {
-              "lap": 13,
-              "duration": 21.731
-            },
-            {
-              "lap": 37,
-              "duration": 21.02
-            },
-            {
-              "lap": 59,
-              "duration": 22.738
-            }
-          ]
-        },
-        {
-          "driver_number": 41,
-          "code": "LIN",
-          "name": "Lindblad",
-          "team": "Racing Bulls",
-          "stints": [
-            {
-              "stint": 1,
-              "compound": "MEDIUM",
-              "lap_start": 1,
-              "lap_end": 18,
-              "fresh": true
-            },
-            {
-              "stint": 2,
-              "compound": "HARD",
-              "lap_start": 19,
-              "lap_end": 46,
-              "fresh": true
-            },
-            {
-              "stint": 3,
-              "compound": "MEDIUM",
-              "lap_start": 47,
-              "lap_end": 70,
-              "fresh": true
-            }
-          ],
-          "pits": [
-            {
-              "lap": 18,
-              "duration": 21.408
-            },
-            {
-              "lap": 46,
-              "duration": 21.551
-            }
-          ]
-        },
-        {
-          "driver_number": 1,
-          "code": "NOR",
-          "name": "Norris",
-          "team": "McLaren",
-          "stints": [
-            {
-              "stint": 1,
-              "compound": "MEDIUM",
-              "lap_start": 1,
-              "lap_end": 21,
-              "fresh": true
-            },
-            {
-              "stint": 2,
-              "compound": "HARD",
-              "lap_start": 22,
-              "lap_end": 47,
-              "fresh": true
-            },
-            {
-              "stint": 3,
-              "compound": "HARD",
-              "lap_start": 48,
-              "lap_end": 71,
-              "fresh": true
-            }
-          ],
-          "pits": [
-            {
-              "lap": 21,
-              "duration": 21.578
-            },
-            {
-              "lap": 47,
-              "duration": 21.816
-            }
-          ]
-        },
-        {
-          "driver_number": 31,
-          "code": "OCO",
-          "name": "Ocon",
-          "team": "Haas F1 Team",
-          "stints": [
-            {
-              "stint": 1,
-              "compound": "MEDIUM",
-              "lap_start": 1,
-              "lap_end": 18,
-              "fresh": true
-            },
-            {
-              "stint": 2,
-              "compound": "MEDIUM",
-              "lap_start": 19,
-              "lap_end": 33,
-              "fresh": true
-            },
-            {
-              "stint": 3,
-              "compound": "HARD",
-              "lap_start": 34,
-              "lap_end": 69,
-              "fresh": true
-            }
-          ],
-          "pits": [
-            {
-              "lap": 18,
-              "duration": 21.878
-            },
-            {
-              "lap": 33,
-              "duration": 25.455
-            }
-          ]
-        },
-        {
-          "driver_number": 11,
-          "code": "PER",
-          "name": "Perez",
-          "team": "Cadillac",
-          "stints": [
-            {
-              "stint": 1,
-              "compound": "MEDIUM",
-              "lap_start": 1,
-              "lap_end": 4,
-              "fresh": true
-            }
-          ],
-          "pits": []
-        },
-        {
-          "driver_number": 81,
-          "code": "PIA",
-          "name": "Piastri",
-          "team": "McLaren",
-          "stints": [
-            {
-              "stint": 1,
-              "compound": "MEDIUM",
-              "lap_start": 1,
-              "lap_end": 19,
-              "fresh": true
-            },
-            {
-              "stint": 2,
-              "compound": "HARD",
-              "lap_start": 20,
-              "lap_end": 42,
-              "fresh": true
-            },
-            {
-              "stint": 3,
-              "compound": "HARD",
-              "lap_start": 43,
-              "lap_end": 71,
-              "fresh": true
-            }
-          ],
-          "pits": [
-            {
-              "lap": 19,
-              "duration": 22.077
-            },
-            {
-              "lap": 42,
-              "duration": 21.209
-            }
-          ]
-        },
-        {
-          "driver_number": 63,
-          "code": "RUS",
-          "name": "Russell",
-          "team": "Mercedes",
-          "stints": [
-            {
-              "stint": 1,
-              "compound": "MEDIUM",
-              "lap_start": 1,
-              "lap_end": 19,
-              "fresh": true
-            },
-            {
-              "stint": 2,
-              "compound": "HARD",
-              "lap_start": 20,
-              "lap_end": 43,
-              "fresh": true
-            },
-            {
-              "stint": 3,
-              "compound": "HARD",
-              "lap_start": 44,
-              "lap_end": 71,
-              "fresh": true
-            }
-          ],
-          "pits": [
-            {
-              "lap": 19,
-              "duration": 21.204
-            },
-            {
-              "lap": 43,
-              "duration": 21.221
-            }
-          ]
-        },
-        {
-          "driver_number": 55,
-          "code": "SAI",
-          "name": "Sainz",
-          "team": "Williams",
-          "stints": [
-            {
-              "stint": 1,
-              "compound": "SOFT",
-              "lap_start": 1,
-              "lap_end": 14,
-              "fresh": true
-            },
-            {
-              "stint": 2,
-              "compound": "MEDIUM",
-              "lap_start": 15,
-              "lap_end": 23,
-              "fresh": true
-            }
-          ],
-          "pits": [
-            {
-              "lap": 14,
-              "duration": 21.371
-            }
-          ]
-        },
-        {
-          "driver_number": 18,
-          "code": "STR",
-          "name": "Stroll",
-          "team": "Aston Martin",
-          "stints": [
-            {
-              "stint": 1,
-              "compound": "MEDIUM",
-              "lap_start": 1,
-              "lap_end": 24,
-              "fresh": true
-            },
-            {
-              "stint": 2,
-              "compound": "SOFT",
-              "lap_start": 25,
-              "lap_end": 45,
-              "fresh": true
-            }
-          ],
-          "pits": [
-            {
-              "lap": 24,
-              "duration": 23.5
-            }
-          ]
-        },
-        {
-          "driver_number": 3,
-          "code": "VER",
-          "name": "Verstappen",
-          "team": "Red Bull Racing",
-          "stints": [
-            {
-              "stint": 1,
-              "compound": "MEDIUM",
-              "lap_start": 1,
-              "lap_end": 18,
-              "fresh": true
-            },
-            {
-              "stint": 2,
-              "compound": "HARD",
-              "lap_start": 19,
-              "lap_end": 49,
-              "fresh": true
-            },
-            {
-              "stint": 3,
-              "compound": "HARD",
-              "lap_start": 50,
-              "lap_end": 71,
-              "fresh": true
-            }
-          ],
-          "pits": [
-            {
-              "lap": 18,
-              "duration": 21.317
-            },
-            {
-              "lap": 49,
-              "duration": 21.252
             }
           ]
         }
@@ -14799,6 +13961,747 @@
           ]
         }
       ]
+    },
+    {
+      "session_key": 11396,
+      "meeting_key": 1297,
+      "name": "United States GP \u00b7 2026",
+      "date": "2026-10-25",
+      "total_laps": 56,
+      "fastest_stop": {
+        "driver": 81,
+        "lap": 15,
+        "duration": 23.413,
+        "code": "PIA"
+      },
+      "drivers": [
+        {
+          "driver_number": 23,
+          "code": "ALB",
+          "name": "Albon",
+          "team": "Williams",
+          "stints": [
+            {
+              "stint": 1,
+              "compound": "SOFT",
+              "lap_start": 1,
+              "lap_end": 16,
+              "fresh": true
+            },
+            {
+              "stint": 2,
+              "compound": "SOFT",
+              "lap_start": 17,
+              "lap_end": 31,
+              "fresh": true
+            },
+            {
+              "stint": 3,
+              "compound": "HARD",
+              "lap_start": 32,
+              "lap_end": 55,
+              "fresh": true
+            }
+          ],
+          "pits": [
+            {
+              "lap": 16,
+              "duration": 24.425
+            },
+            {
+              "lap": 31,
+              "duration": 23.698
+            }
+          ]
+        },
+        {
+          "driver_number": 14,
+          "code": "ALO",
+          "name": "Alonso",
+          "team": "Aston Martin",
+          "stints": [
+            {
+              "stint": 1,
+              "compound": "SOFT",
+              "lap_start": 1,
+              "lap_end": 28,
+              "fresh": true
+            },
+            {
+              "stint": 2,
+              "compound": "MEDIUM",
+              "lap_start": 29,
+              "lap_end": 42,
+              "fresh": true
+            },
+            {
+              "stint": 3,
+              "compound": "SOFT",
+              "lap_start": 43,
+              "lap_end": 55,
+              "fresh": false
+            }
+          ],
+          "pits": [
+            {
+              "lap": 28,
+              "duration": 24.202
+            },
+            {
+              "lap": 42,
+              "duration": 40.424
+            }
+          ]
+        },
+        {
+          "driver_number": 12,
+          "code": "ANT",
+          "name": "Antonelli",
+          "team": "Mercedes",
+          "stints": [
+            {
+              "stint": 1,
+              "compound": "MEDIUM",
+              "lap_start": 1,
+              "lap_end": 24,
+              "fresh": true
+            },
+            {
+              "stint": 2,
+              "compound": "HARD",
+              "lap_start": 25,
+              "lap_end": 56,
+              "fresh": true
+            }
+          ],
+          "pits": [
+            {
+              "lap": 24,
+              "duration": 23.594
+            }
+          ]
+        },
+        {
+          "driver_number": 87,
+          "code": "BEA",
+          "name": "Bearman",
+          "team": "Haas F1 Team",
+          "stints": [
+            {
+              "stint": 1,
+              "compound": "SOFT",
+              "lap_start": 1,
+              "lap_end": 13,
+              "fresh": true
+            },
+            {
+              "stint": 2,
+              "compound": "HARD",
+              "lap_start": 14,
+              "lap_end": 22,
+              "fresh": true
+            },
+            {
+              "stint": 3,
+              "compound": "MEDIUM",
+              "lap_start": 23,
+              "lap_end": 24,
+              "fresh": true
+            }
+          ],
+          "pits": [
+            {
+              "lap": 13,
+              "duration": 24.217
+            },
+            {
+              "lap": 22,
+              "duration": 34.744
+            }
+          ]
+        },
+        {
+          "driver_number": 5,
+          "code": "BOR",
+          "name": "Bortoleto",
+          "team": "Audi",
+          "stints": [
+            {
+              "stint": 1,
+              "compound": "SOFT",
+              "lap_start": 1,
+              "lap_end": 26,
+              "fresh": true
+            },
+            {
+              "stint": 2,
+              "compound": "HARD",
+              "lap_start": 27,
+              "lap_end": 50,
+              "fresh": true
+            },
+            {
+              "stint": 3,
+              "compound": "SOFT",
+              "lap_start": 51,
+              "lap_end": 55,
+              "fresh": true
+            }
+          ],
+          "pits": [
+            {
+              "lap": 26,
+              "duration": 24.084
+            },
+            {
+              "lap": 50,
+              "duration": 23.974
+            }
+          ]
+        },
+        {
+          "driver_number": 77,
+          "code": "BOT",
+          "name": "Bottas",
+          "team": "Cadillac",
+          "stints": [
+            {
+              "stint": 1,
+              "compound": "HARD",
+              "lap_start": 1,
+              "lap_end": 29,
+              "fresh": true
+            },
+            {
+              "stint": 2,
+              "compound": "SOFT",
+              "lap_start": 30,
+              "lap_end": 48,
+              "fresh": true
+            }
+          ],
+          "pits": [
+            {
+              "lap": 29,
+              "duration": 24.241
+            }
+          ]
+        },
+        {
+          "driver_number": 43,
+          "code": "COL",
+          "name": "Colapinto",
+          "team": "Alpine",
+          "stints": [
+            {
+              "stint": 1,
+              "compound": "HARD",
+              "lap_start": 1,
+              "lap_end": 30,
+              "fresh": true
+            },
+            {
+              "stint": 2,
+              "compound": "SOFT",
+              "lap_start": 31,
+              "lap_end": 35,
+              "fresh": true
+            }
+          ],
+          "pits": [
+            {
+              "lap": 30,
+              "duration": 25.366
+            }
+          ]
+        },
+        {
+          "driver_number": 10,
+          "code": "GAS",
+          "name": "Gasly",
+          "team": "Alpine",
+          "stints": [
+            {
+              "stint": 1,
+              "compound": "SOFT",
+              "lap_start": 1,
+              "lap_end": 24,
+              "fresh": true
+            },
+            {
+              "stint": 2,
+              "compound": "HARD",
+              "lap_start": 25,
+              "lap_end": 56,
+              "fresh": true
+            }
+          ],
+          "pits": [
+            {
+              "lap": 24,
+              "duration": 26.982
+            }
+          ]
+        },
+        {
+          "driver_number": 6,
+          "code": "HAD",
+          "name": "Hadjar",
+          "team": "Red Bull Racing",
+          "stints": [
+            {
+              "stint": 1,
+              "compound": "SOFT",
+              "lap_start": 1,
+              "lap_end": 25,
+              "fresh": true
+            },
+            {
+              "stint": 2,
+              "compound": "HARD",
+              "lap_start": 26,
+              "lap_end": 56,
+              "fresh": true
+            }
+          ],
+          "pits": [
+            {
+              "lap": 25,
+              "duration": 24.066
+            }
+          ]
+        },
+        {
+          "driver_number": 44,
+          "code": "HAM",
+          "name": "Hamilton",
+          "team": "Ferrari",
+          "stints": [
+            {
+              "stint": 1,
+              "compound": "SOFT",
+              "lap_start": 1,
+              "lap_end": 14,
+              "fresh": false
+            },
+            {
+              "stint": 2,
+              "compound": "MEDIUM",
+              "lap_start": 15,
+              "lap_end": 38,
+              "fresh": true
+            },
+            {
+              "stint": 3,
+              "compound": "HARD",
+              "lap_start": 39,
+              "lap_end": 56,
+              "fresh": true
+            }
+          ],
+          "pits": [
+            {
+              "lap": 14,
+              "duration": 24.12
+            },
+            {
+              "lap": 38,
+              "duration": 23.955
+            }
+          ]
+        },
+        {
+          "driver_number": 27,
+          "code": "HUL",
+          "name": "Hulkenberg",
+          "team": "Audi",
+          "stints": [
+            {
+              "stint": 1,
+              "compound": "SOFT",
+              "lap_start": 1,
+              "lap_end": 29,
+              "fresh": true
+            },
+            {
+              "stint": 2,
+              "compound": "HARD",
+              "lap_start": 30,
+              "lap_end": 56,
+              "fresh": true
+            }
+          ],
+          "pits": [
+            {
+              "lap": 29,
+              "duration": 23.929
+            }
+          ]
+        },
+        {
+          "driver_number": 30,
+          "code": "LAW",
+          "name": "Lawson",
+          "team": "Racing Bulls",
+          "stints": [
+            {
+              "stint": 1,
+              "compound": "SOFT",
+              "lap_start": 1,
+              "lap_end": 25,
+              "fresh": true
+            },
+            {
+              "stint": 2,
+              "compound": "HARD",
+              "lap_start": 26,
+              "lap_end": 56,
+              "fresh": true
+            }
+          ],
+          "pits": [
+            {
+              "lap": 25,
+              "duration": 24.226
+            }
+          ]
+        },
+        {
+          "driver_number": 16,
+          "code": "LEC",
+          "name": "Leclerc",
+          "team": "Ferrari",
+          "stints": [
+            {
+              "stint": 1,
+              "compound": "SOFT",
+              "lap_start": 1,
+              "lap_end": 15,
+              "fresh": true
+            },
+            {
+              "stint": 2,
+              "compound": "MEDIUM",
+              "lap_start": 16,
+              "lap_end": 39,
+              "fresh": true
+            },
+            {
+              "stint": 3,
+              "compound": "HARD",
+              "lap_start": 40,
+              "lap_end": 56,
+              "fresh": true
+            }
+          ],
+          "pits": [
+            {
+              "lap": 15,
+              "duration": 24.072
+            },
+            {
+              "lap": 39,
+              "duration": 24.227
+            }
+          ]
+        },
+        {
+          "driver_number": 41,
+          "code": "LIN",
+          "name": "Lindblad",
+          "team": "Racing Bulls",
+          "stints": [
+            {
+              "stint": 1,
+              "compound": "SOFT",
+              "lap_start": 1,
+              "lap_end": 18,
+              "fresh": true
+            },
+            {
+              "stint": 2,
+              "compound": "MEDIUM",
+              "lap_start": 19,
+              "lap_end": 40,
+              "fresh": true
+            },
+            {
+              "stint": 3,
+              "compound": "SOFT",
+              "lap_start": 41,
+              "lap_end": 55,
+              "fresh": false
+            }
+          ],
+          "pits": [
+            {
+              "lap": 18,
+              "duration": 23.793
+            },
+            {
+              "lap": 40,
+              "duration": 24.505
+            }
+          ]
+        },
+        {
+          "driver_number": 1,
+          "code": "NOR",
+          "name": "Norris",
+          "team": "McLaren",
+          "stints": [
+            {
+              "stint": 1,
+              "compound": "MEDIUM",
+              "lap_start": 1,
+              "lap_end": 16,
+              "fresh": true
+            },
+            {
+              "stint": 2,
+              "compound": "HARD",
+              "lap_start": 17,
+              "lap_end": 56,
+              "fresh": true
+            }
+          ],
+          "pits": [
+            {
+              "lap": 16,
+              "duration": 25.76
+            }
+          ]
+        },
+        {
+          "driver_number": 31,
+          "code": "OCO",
+          "name": "Ocon",
+          "team": "Haas F1 Team",
+          "stints": [
+            {
+              "stint": 1,
+              "compound": "SOFT",
+              "lap_start": 1,
+              "lap_end": 21,
+              "fresh": true
+            },
+            {
+              "stint": 2,
+              "compound": "HARD",
+              "lap_start": 22,
+              "lap_end": 55,
+              "fresh": true
+            }
+          ],
+          "pits": [
+            {
+              "lap": 21,
+              "duration": 24.937
+            }
+          ]
+        },
+        {
+          "driver_number": 11,
+          "code": "PER",
+          "name": "Perez",
+          "team": "Cadillac",
+          "stints": [
+            {
+              "stint": 1,
+              "compound": "SOFT",
+              "lap_start": 1,
+              "lap_end": 23,
+              "fresh": true
+            },
+            {
+              "stint": 2,
+              "compound": "HARD",
+              "lap_start": 24,
+              "lap_end": 55,
+              "fresh": true
+            }
+          ],
+          "pits": [
+            {
+              "lap": 23,
+              "duration": 25.184
+            }
+          ]
+        },
+        {
+          "driver_number": 81,
+          "code": "PIA",
+          "name": "Piastri",
+          "team": "McLaren",
+          "stints": [
+            {
+              "stint": 1,
+              "compound": "MEDIUM",
+              "lap_start": 1,
+              "lap_end": 15,
+              "fresh": true
+            },
+            {
+              "stint": 2,
+              "compound": "HARD",
+              "lap_start": 16,
+              "lap_end": 56,
+              "fresh": true
+            }
+          ],
+          "pits": [
+            {
+              "lap": 15,
+              "duration": 23.413
+            }
+          ]
+        },
+        {
+          "driver_number": 63,
+          "code": "RUS",
+          "name": "Russell",
+          "team": "Mercedes",
+          "stints": [
+            {
+              "stint": 1,
+              "compound": "MEDIUM",
+              "lap_start": 1,
+              "lap_end": 22,
+              "fresh": true
+            },
+            {
+              "stint": 2,
+              "compound": "HARD",
+              "lap_start": 23,
+              "lap_end": 56,
+              "fresh": true
+            }
+          ],
+          "pits": [
+            {
+              "lap": 22,
+              "duration": 29.761
+            }
+          ]
+        },
+        {
+          "driver_number": 55,
+          "code": "SAI",
+          "name": "Sainz",
+          "team": "Williams",
+          "stints": [
+            {
+              "stint": 1,
+              "compound": "SOFT",
+              "lap_start": 1,
+              "lap_end": 17,
+              "fresh": true
+            },
+            {
+              "stint": 2,
+              "compound": "HARD",
+              "lap_start": 18,
+              "lap_end": 38,
+              "fresh": true
+            },
+            {
+              "stint": 3,
+              "compound": "SOFT",
+              "lap_start": 39,
+              "lap_end": 55,
+              "fresh": true
+            }
+          ],
+          "pits": [
+            {
+              "lap": 17,
+              "duration": 33.692
+            },
+            {
+              "lap": 38,
+              "duration": 24.38
+            }
+          ]
+        },
+        {
+          "driver_number": 18,
+          "code": "STR",
+          "name": "Stroll",
+          "team": "Aston Martin",
+          "stints": [
+            {
+              "stint": 1,
+              "compound": "MEDIUM",
+              "lap_start": 1,
+              "lap_end": 1,
+              "fresh": true
+            },
+            {
+              "stint": 2,
+              "compound": "SOFT",
+              "lap_start": 2,
+              "lap_end": 41,
+              "fresh": true
+            },
+            {
+              "stint": 3,
+              "compound": "SOFT",
+              "lap_start": 42,
+              "lap_end": 55,
+              "fresh": true
+            }
+          ],
+          "pits": [
+            {
+              "lap": 15,
+              "duration": 24.338
+            },
+            {
+              "lap": 41,
+              "duration": 23.824
+            }
+          ]
+        },
+        {
+          "driver_number": 3,
+          "code": "VER",
+          "name": "Verstappen",
+          "team": "Red Bull Racing",
+          "stints": [
+            {
+              "stint": 1,
+              "compound": "SOFT",
+              "lap_start": 1,
+              "lap_end": 13,
+              "fresh": true
+            },
+            {
+              "stint": 2,
+              "compound": "SOFT",
+              "lap_start": 14,
+              "lap_end": 31,
+              "fresh": true
+            },
+            {
+              "stint": 3,
+              "compound": "MEDIUM",
+              "lap_start": 32,
+              "lap_end": 56,
+              "fresh": true
+            }
+          ],
+          "pits": [
+            {
+              "lap": 13,
+              "duration": 23.96
+            },
+            {
+              "lap": 31,
+              "duration": 25.389
+            }
+          ]
+        }
+      ]
     }
   ],
   "teammates": [
@@ -14809,7 +14712,7 @@
         "id": "norris",
         "name": "Lando Norris",
         "code": "NOR",
-        "points": 264,
+        "points": 274,
         "wins": 0,
         "podiums": 1,
         "poles": 0,
@@ -14824,7 +14727,7 @@
         "id": "piastri",
         "name": "Oscar Piastri",
         "code": "PIA",
-        "points": 167,
+        "points": 182,
         "wins": 0,
         "podiums": 2,
         "poles": 0,
@@ -14843,7 +14746,7 @@
         "id": "russell",
         "name": "George Russell",
         "code": "RUS",
-        "points": 264,
+        "points": 282,
         "wins": 1,
         "podiums": 2,
         "poles": 2,
@@ -14858,7 +14761,7 @@
         "id": "antonelli",
         "name": "Andrea Kimi Antonelli",
         "code": "ANT",
-        "points": 402,
+        "points": 427,
         "wins": 4,
         "podiums": 5,
         "poles": 3,
@@ -14877,7 +14780,7 @@
         "id": "leclerc",
         "name": "Charles Leclerc",
         "code": "LEC",
-        "points": 250,
+        "points": 256,
         "wins": 0,
         "podiums": 2,
         "poles": 0,
@@ -14892,7 +14795,7 @@
         "id": "hamilton",
         "name": "Lewis Hamilton",
         "code": "HAM",
-        "points": 267,
+        "points": 275,
         "wins": 0,
         "podiums": 2,
         "poles": 0,
@@ -14911,7 +14814,7 @@
         "id": "max_verstappen",
         "name": "Max Verstappen",
         "code": "VER",
-        "points": 304,
+        "points": 316,
         "wins": 0,
         "podiums": 1,
         "poles": 0,
@@ -14926,7 +14829,7 @@
         "id": "hadjar",
         "name": "Isack Hadjar",
         "code": "HAD",
-        "points": 122,
+        "points": 126,
         "wins": 0,
         "podiums": 0,
         "poles": 0,
@@ -15047,7 +14950,7 @@
         "id": "lawson",
         "name": "Liam Lawson",
         "code": "LAW",
-        "points": 89,
+        "points": 91,
         "wins": 0,
         "podiums": 0,
         "poles": 0,
@@ -15130,7 +15033,7 @@
         "id": "bortoleto",
         "name": "Gabriel Bortoleto",
         "code": "BOR",
-        "points": 14,
+        "points": 15,
         "wins": 0,
         "podiums": 0,
         "poles": 0,
@@ -15192,13 +15095,13 @@
         "prob": 0.0
       },
       {
-        "driver_id": "hamilton",
-        "name": "L. Hamilton",
+        "driver_id": "russell",
+        "name": "G. Russell",
         "prob": 0.0
       },
       {
-        "driver_id": "russell",
-        "name": "G. Russell",
+        "driver_id": "hamilton",
+        "name": "L. Hamilton",
         "prob": 0.0
       },
       {
