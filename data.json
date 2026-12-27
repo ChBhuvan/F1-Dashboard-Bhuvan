@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T21:24:06.419304+00:00",
+  "updated_at": "2026-12-27T08:12:05.846448+00:00",
   "season": 2026,
   "drivers": [
     {
@@ -626,16 +626,16 @@
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcHd2TUtGblV2X1FWSk13eGw2MEI3YXZmeVhXNTJoUTBkeW9RYzFCXy1hclBTc0hjYzRBb2R5V1BjR3dxRnBEdjgxNl9TbDM0M0hYelJ1dW1hNXY3Y3dzS2V3T2Zac0tJa1l2b3lmWmtpLUZLLWVzaXZMMG9Kdzl3N0RDY09MSTZ1VGRiTjVsR0VBSzd5Y29BamMxa1dsUms3ZGRpQnN5ejhjRlBBTExWeC12N1VHUFVJQk9MM3pR?oc=5"
     },
     {
-      "headline": "The incredible stats behind the 2026 F1 season - Formula 1",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQb3h0aGlyQWZua0RmWmdpS3BNVmFQWnlYVUpXd3VQRWVRcnFvMThPYjA3Unk5TnUzY21QSkFDSExCVC11OTZGYlRxekVvOVpmWGE2VGF0Z2dpQkNhbXpyUW1iZk5xdjBaU0U2bGJaTC1tVmFfV3hybHlPWHlxQnBBdjVjYUM1dDdkTy1zR2dNM2xmZHBGVllEVEdVSjJKblhreXR5bmFSbm53V1l2ZHVzSDhGSk15OXZ1RGxhQ3ctT05nRlo3bGc?oc=5"
-    },
-    {
       "headline": "F1 2026 awards: Best race, best radio, biggest shock, best Grid Walk moment and more from this season in Formula 1 - Sky Sports",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTmNqYU5xWk9qQWtKaUtEbDQwdmdqbEhtN1JodFpZWDNZQUE3SEVWbEtWU01GemJZWFFGa090U2FBVFRHREpMXzVQbzgtU2pYU01EZmhlR2pEc2NOUC1FN3M5UWkyOURLMFB5SDJGNTZwZVdjVFY3YkJ1eER5V0lXb1VTakFoeUxlTy1PUnVtRnVSMDdKekVYdXhsNXZxY2pabk5PalFmeGhUXzBpaE1sQ0hZVERfeGRRNUhZbTJZQjZwTklqcWYwTE5DdmZPWjQyRmVoNEpvXzJ6TTVvZnJmUm9ieTBNUVI1?oc=5"
     },
     {
-      "headline": "Alan Jones\u2019s 10 greatest F1 drives - Autosport",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSjFLSURYc2NjXzdnRGxZaVZObUVGenBka1FHeUpXOEJ2XzVMaWM1UVViTWNDeEVFdnJUOXhpaUhrN28tX1NPZFh3TThNbjZRRzVZZlVOOVB6S1JoYlB1SmVmMUFLdWxEbThRUFBzU1hudkVyS1AwVzhXZ0VTM281OURwcw?oc=5"
+      "headline": "Why each F1 driver chose their racing number - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRWFrZVdRYlVOS3l2WlZlQ3RzVFBudkNIZzZBTGdjczdIbzIyc0o3ZlNGX3I5OEFGcHNSTFg1MFZ3MW9pelhDMHRxLVNKQjJWTlQ0QVhIcndVWmdCZ195b0hKQXBtWmxnNmxUbTdtOHBWT1hDVEF6NDc1dUZvMHZKUWQzSUpCeTdBUVpfTFZ4bmhwd2pKaTk2S2VBbWRuSDB4cjdKNjc0ZU9Lb2xPOTQ0?oc=5"
+    },
+    {
+      "headline": "2027 Formula 1 pre-season testing: All dates, details and key information - Motorsport.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPR25fVUM0a3BTd0hUMTZ3WU5OV081c3ZSSXV2UzlVNEFSR3lEbE96Y0Y5VEo5cUg2SWszZHBkeEZOck1vaVdvVUVoZ3RvMVVKTkF2U3Fxckl4ZWdzbVBkdW1fT0pFVTM0eklaOUsxbGFtZmJ5dDR0SzJuZ0FmanJsTzR2MlRuWW9GVkRHbDVBNk9HazNiRjNudmM0RVQ2UHFKdDFLblZ6dmQxTmRpNFd1cDc1MzE1c0E?oc=5"
     }
   ],
   "stats": {
@@ -10764,16 +10764,16 @@
       ]
     },
     {
-      "session_key": 11428,
-      "meeting_key": 1301,
-      "name": "Qatar GP \u00b7 2026",
-      "date": "2026-11-29",
-      "total_laps": 57,
+      "session_key": 11361,
+      "meeting_key": 1293,
+      "name": "Italian GP \u00b7 2026",
+      "date": "2026-09-06",
+      "total_laps": 53,
       "fastest_stop": {
-        "driver": 5,
-        "lap": 9,
-        "duration": 27.823,
-        "code": "BOR"
+        "driver": 27,
+        "lap": 27,
+        "duration": 24.246,
+        "code": "HUL"
       },
       "drivers": [
         {
@@ -10786,32 +10786,32 @@
               "stint": 1,
               "compound": "MEDIUM",
               "lap_start": 1,
-              "lap_end": 16,
+              "lap_end": 3,
               "fresh": true
             },
             {
               "stint": 2,
               "compound": "HARD",
-              "lap_start": 17,
-              "lap_end": 33,
+              "lap_start": 4,
+              "lap_end": 46,
               "fresh": true
             },
             {
               "stint": 3,
-              "compound": "HARD",
-              "lap_start": 34,
-              "lap_end": 55,
+              "compound": "SOFT",
+              "lap_start": 47,
+              "lap_end": 52,
               "fresh": true
             }
           ],
           "pits": [
             {
-              "lap": 16,
-              "duration": 28.046
+              "lap": 3,
+              "duration": 1842.5
             },
             {
-              "lap": 33,
-              "duration": 39.662
+              "lap": 46,
+              "duration": 26.394
             }
           ]
         },
@@ -10823,23 +10823,23 @@
           "stints": [
             {
               "stint": 1,
-              "compound": "MEDIUM",
+              "compound": "HARD",
               "lap_start": 1,
-              "lap_end": 18,
+              "lap_end": 3,
               "fresh": true
             },
             {
               "stint": 2,
-              "compound": "MEDIUM",
-              "lap_start": 19,
-              "lap_end": 34,
+              "compound": "SOFT",
+              "lap_start": 4,
+              "lap_end": 23,
               "fresh": true
             }
           ],
           "pits": [
             {
-              "lap": 18,
-              "duration": 28.504
+              "lap": 3,
+              "duration": 1839.4
             }
           ]
         },
@@ -10851,34 +10851,34 @@
           "stints": [
             {
               "stint": 1,
-              "compound": "MEDIUM",
+              "compound": "HARD",
               "lap_start": 1,
-              "lap_end": 11,
+              "lap_end": 3,
               "fresh": true
             },
             {
               "stint": 2,
-              "compound": "HARD",
-              "lap_start": 12,
-              "lap_end": 35,
+              "compound": "MEDIUM",
+              "lap_start": 4,
+              "lap_end": 28,
               "fresh": true
             },
             {
               "stint": 3,
-              "compound": "HARD",
-              "lap_start": 36,
-              "lap_end": 57,
+              "compound": "MEDIUM",
+              "lap_start": 29,
+              "lap_end": 53,
               "fresh": true
             }
           ],
           "pits": [
             {
-              "lap": 11,
-              "duration": 34.214
+              "lap": 3,
+              "duration": 1842.6
             },
             {
-              "lap": 35,
-              "duration": 27.95
+              "lap": 28,
+              "duration": 24.963
             }
           ]
         },
@@ -10890,34 +10890,23 @@
           "stints": [
             {
               "stint": 1,
-              "compound": "MEDIUM",
+              "compound": "SOFT",
               "lap_start": 1,
-              "lap_end": 13,
+              "lap_end": 3,
               "fresh": true
             },
             {
               "stint": 2,
-              "compound": "MEDIUM",
-              "lap_start": 14,
-              "lap_end": 31,
-              "fresh": true
-            },
-            {
-              "stint": 3,
               "compound": "HARD",
-              "lap_start": 32,
-              "lap_end": 56,
+              "lap_start": 4,
+              "lap_end": 53,
               "fresh": true
             }
           ],
           "pits": [
             {
-              "lap": 13,
-              "duration": 28.636
-            },
-            {
-              "lap": 31,
-              "duration": 28.653
+              "lap": 3,
+              "duration": 1843.4
             }
           ]
         },
@@ -10929,34 +10918,23 @@
           "stints": [
             {
               "stint": 1,
-              "compound": "MEDIUM",
+              "compound": "SOFT",
               "lap_start": 1,
-              "lap_end": 9,
+              "lap_end": 3,
               "fresh": true
             },
             {
               "stint": 2,
-              "compound": "HARD",
-              "lap_start": 10,
-              "lap_end": 30,
-              "fresh": true
-            },
-            {
-              "stint": 3,
               "compound": "MEDIUM",
-              "lap_start": 31,
-              "lap_end": 56,
+              "lap_start": 4,
+              "lap_end": 53,
               "fresh": true
             }
           ],
           "pits": [
             {
-              "lap": 9,
-              "duration": 27.823
-            },
-            {
-              "lap": 30,
-              "duration": 30.786
+              "lap": 3,
+              "duration": 1842.7
             }
           ]
         },
@@ -10968,73 +10946,34 @@
           "stints": [
             {
               "stint": 1,
-              "compound": "MEDIUM",
+              "compound": "SOFT",
               "lap_start": 1,
-              "lap_end": 9,
+              "lap_end": 3,
               "fresh": true
             },
             {
               "stint": 2,
-              "compound": "HARD",
-              "lap_start": 10,
-              "lap_end": 30,
+              "compound": "MEDIUM",
+              "lap_start": 4,
+              "lap_end": 27,
               "fresh": true
             },
             {
               "stint": 3,
-              "compound": "HARD",
-              "lap_start": 31,
-              "lap_end": 54,
+              "compound": "SOFT",
+              "lap_start": 28,
+              "lap_end": 51,
               "fresh": true
             }
           ],
           "pits": [
             {
-              "lap": 9,
-              "duration": 30.441
+              "lap": 3,
+              "duration": 1841.8
             },
             {
-              "lap": 30,
-              "duration": 28.748
-            }
-          ]
-        },
-        {
-          "driver_number": 51,
-          "code": "CAM",
-          "name": "Camara",
-          "team": "Haas F1 Team",
-          "stints": [
-            {
-              "stint": 1,
-              "compound": "MEDIUM",
-              "lap_start": 1,
-              "lap_end": 10,
-              "fresh": true
-            },
-            {
-              "stint": 2,
-              "compound": "HARD",
-              "lap_start": 11,
-              "lap_end": 37,
-              "fresh": true
-            },
-            {
-              "stint": 3,
-              "compound": "MEDIUM",
-              "lap_start": 38,
-              "lap_end": 56,
-              "fresh": true
-            }
-          ],
-          "pits": [
-            {
-              "lap": 10,
-              "duration": 29.996
-            },
-            {
-              "lap": 37,
-              "duration": 31.111
+              "lap": 27,
+              "duration": 35.251
             }
           ]
         },
@@ -11046,34 +10985,23 @@
           "stints": [
             {
               "stint": 1,
-              "compound": "HARD",
+              "compound": "MEDIUM",
               "lap_start": 1,
-              "lap_end": 27,
+              "lap_end": 3,
               "fresh": true
             },
             {
               "stint": 2,
               "compound": "HARD",
-              "lap_start": 28,
-              "lap_end": 46,
-              "fresh": true
-            },
-            {
-              "stint": 3,
-              "compound": "MEDIUM",
-              "lap_start": 47,
-              "lap_end": 56,
+              "lap_start": 4,
+              "lap_end": 53,
               "fresh": true
             }
           ],
           "pits": [
             {
-              "lap": 27,
-              "duration": 34.522
-            },
-            {
-              "lap": 46,
-              "duration": 28.63
+              "lap": 3,
+              "duration": 1844.9
             }
           ]
         },
@@ -11087,71 +11015,21 @@
               "stint": 1,
               "compound": "MEDIUM",
               "lap_start": 1,
-              "lap_end": 14,
+              "lap_end": 3,
               "fresh": true
             },
             {
               "stint": 2,
               "compound": "HARD",
-              "lap_start": 15,
-              "lap_end": 41,
-              "fresh": true
-            },
-            {
-              "stint": 3,
-              "compound": "HARD",
-              "lap_start": 42,
-              "lap_end": 56,
+              "lap_start": 4,
+              "lap_end": 53,
               "fresh": true
             }
           ],
           "pits": [
             {
-              "lap": 14,
-              "duration": 28.851
-            },
-            {
-              "lap": 41,
-              "duration": 29.379
-            }
-          ]
-        },
-        {
-          "driver_number": 6,
-          "code": "HAD",
-          "name": "Hadjar",
-          "team": "Red Bull Racing",
-          "stints": [
-            {
-              "stint": 1,
-              "compound": "MEDIUM",
-              "lap_start": 1,
-              "lap_end": 11,
-              "fresh": true
-            },
-            {
-              "stint": 2,
-              "compound": "HARD",
-              "lap_start": 12,
-              "lap_end": 31,
-              "fresh": true
-            },
-            {
-              "stint": 3,
-              "compound": "HARD",
-              "lap_start": 32,
-              "lap_end": 57,
-              "fresh": true
-            }
-          ],
-          "pits": [
-            {
-              "lap": 11,
-              "duration": 40.618
-            },
-            {
-              "lap": 31,
-              "duration": 31.182
+              "lap": 3,
+              "duration": 1844.6
             }
           ]
         },
@@ -11163,34 +11041,23 @@
           "stints": [
             {
               "stint": 1,
-              "compound": "MEDIUM",
+              "compound": "SOFT",
               "lap_start": 1,
-              "lap_end": 16,
+              "lap_end": 3,
               "fresh": true
             },
             {
               "stint": 2,
-              "compound": "HARD",
-              "lap_start": 17,
-              "lap_end": 37,
-              "fresh": true
-            },
-            {
-              "stint": 3,
-              "compound": "HARD",
-              "lap_start": 38,
-              "lap_end": 57,
+              "compound": "MEDIUM",
+              "lap_start": 4,
+              "lap_end": 53,
               "fresh": true
             }
           ],
           "pits": [
             {
-              "lap": 16,
-              "duration": 28.277
-            },
-            {
-              "lap": 37,
-              "duration": 28.287
+              "lap": 3,
+              "duration": 1845.2
             }
           ]
         },
@@ -11204,32 +11071,32 @@
               "stint": 1,
               "compound": "MEDIUM",
               "lap_start": 1,
-              "lap_end": 10,
+              "lap_end": 3,
               "fresh": true
             },
             {
               "stint": 2,
               "compound": "HARD",
-              "lap_start": 11,
-              "lap_end": 37,
+              "lap_start": 4,
+              "lap_end": 27,
               "fresh": true
             },
             {
               "stint": 3,
               "compound": "MEDIUM",
-              "lap_start": 38,
-              "lap_end": 56,
-              "fresh": true
+              "lap_start": 28,
+              "lap_end": 53,
+              "fresh": false
             }
           ],
           "pits": [
             {
-              "lap": 10,
-              "duration": 27.917
+              "lap": 3,
+              "duration": 1844.1
             },
             {
-              "lap": 37,
-              "duration": 28.048
+              "lap": 27,
+              "duration": 24.246
             }
           ]
         },
@@ -11237,38 +11104,38 @@
           "driver_number": 30,
           "code": "LAW",
           "name": "Lawson",
-          "team": "Racing Bulls",
+          "team": "Red Bull Racing",
           "stints": [
             {
               "stint": 1,
               "compound": "MEDIUM",
               "lap_start": 1,
-              "lap_end": 16,
+              "lap_end": 3,
               "fresh": true
             },
             {
               "stint": 2,
               "compound": "HARD",
-              "lap_start": 17,
-              "lap_end": 31,
+              "lap_start": 4,
+              "lap_end": 12,
               "fresh": true
             },
             {
               "stint": 3,
-              "compound": "HARD",
-              "lap_start": 32,
-              "lap_end": 56,
-              "fresh": true
+              "compound": "MEDIUM",
+              "lap_start": 13,
+              "lap_end": 53,
+              "fresh": false
             }
           ],
           "pits": [
             {
-              "lap": 16,
-              "duration": 28.244
+              "lap": 3,
+              "duration": 1841.5
             },
             {
-              "lap": 31,
-              "duration": 28.645
+              "lap": 12,
+              "duration": 31.197
             }
           ]
         },
@@ -11280,36 +11147,13 @@
           "stints": [
             {
               "stint": 1,
-              "compound": "MEDIUM",
+              "compound": "SOFT",
               "lap_start": 1,
-              "lap_end": 15,
-              "fresh": true
-            },
-            {
-              "stint": 2,
-              "compound": "HARD",
-              "lap_start": 16,
-              "lap_end": 30,
-              "fresh": true
-            },
-            {
-              "stint": 3,
-              "compound": "HARD",
-              "lap_start": 31,
-              "lap_end": 57,
+              "lap_end": 1,
               "fresh": true
             }
           ],
-          "pits": [
-            {
-              "lap": 15,
-              "duration": 38.07
-            },
-            {
-              "lap": 30,
-              "duration": 28.497
-            }
-          ]
+          "pits": []
         },
         {
           "driver_number": 41,
@@ -11321,11 +11165,23 @@
               "stint": 1,
               "compound": "MEDIUM",
               "lap_start": 1,
-              "lap_end": 12,
+              "lap_end": 3,
+              "fresh": true
+            },
+            {
+              "stint": 2,
+              "compound": "HARD",
+              "lap_start": 4,
+              "lap_end": 53,
               "fresh": true
             }
           ],
-          "pits": []
+          "pits": [
+            {
+              "lap": 3,
+              "duration": 1842.6
+            }
+          ]
         },
         {
           "driver_number": 1,
@@ -11337,32 +11193,60 @@
               "stint": 1,
               "compound": "MEDIUM",
               "lap_start": 1,
-              "lap_end": 11,
+              "lap_end": 3,
               "fresh": true
             },
             {
               "stint": 2,
               "compound": "HARD",
-              "lap_start": 12,
-              "lap_end": 38,
-              "fresh": true
-            },
-            {
-              "stint": 3,
-              "compound": "MEDIUM",
-              "lap_start": 39,
-              "lap_end": 57,
+              "lap_start": 4,
+              "lap_end": 53,
               "fresh": true
             }
           ],
           "pits": [
             {
-              "lap": 11,
-              "duration": 28.253
+              "lap": 3,
+              "duration": 1840.7
+            }
+          ]
+        },
+        {
+          "driver_number": 31,
+          "code": "OCO",
+          "name": "Ocon",
+          "team": "Haas F1 Team",
+          "stints": [
+            {
+              "stint": 1,
+              "compound": "SOFT",
+              "lap_start": 1,
+              "lap_end": 3,
+              "fresh": true
             },
             {
-              "lap": 38,
-              "duration": 27.881
+              "stint": 2,
+              "compound": "HARD",
+              "lap_start": 4,
+              "lap_end": 27,
+              "fresh": true
+            },
+            {
+              "stint": 3,
+              "compound": "MEDIUM",
+              "lap_start": 28,
+              "lap_end": 52,
+              "fresh": true
+            }
+          ],
+          "pits": [
+            {
+              "lap": 3,
+              "duration": 1842.6
+            },
+            {
+              "lap": 27,
+              "duration": 27.2
             }
           ]
         },
@@ -11374,34 +11258,34 @@
           "stints": [
             {
               "stint": 1,
-              "compound": "HARD",
+              "compound": "SOFT",
               "lap_start": 1,
-              "lap_end": 21,
+              "lap_end": 3,
               "fresh": true
             },
             {
               "stint": 2,
-              "compound": "HARD",
-              "lap_start": 22,
-              "lap_end": 45,
+              "compound": "SOFT",
+              "lap_start": 4,
+              "lap_end": 27,
               "fresh": true
             },
             {
               "stint": 3,
               "compound": "MEDIUM",
-              "lap_start": 46,
-              "lap_end": 55,
+              "lap_start": 28,
+              "lap_end": 52,
               "fresh": true
             }
           ],
           "pits": [
             {
-              "lap": 21,
-              "duration": 29.462
+              "lap": 3,
+              "duration": 1842.5
             },
             {
-              "lap": 45,
-              "duration": 30.949
+              "lap": 27,
+              "duration": 28.458
             }
           ]
         },
@@ -11415,32 +11299,21 @@
               "stint": 1,
               "compound": "MEDIUM",
               "lap_start": 1,
-              "lap_end": 11,
+              "lap_end": 3,
               "fresh": true
             },
             {
               "stint": 2,
               "compound": "HARD",
-              "lap_start": 12,
-              "lap_end": 33,
-              "fresh": true
-            },
-            {
-              "stint": 3,
-              "compound": "MEDIUM",
-              "lap_start": 34,
-              "lap_end": 57,
+              "lap_start": 4,
+              "lap_end": 53,
               "fresh": true
             }
           ],
           "pits": [
             {
-              "lap": 11,
-              "duration": 28.301
-            },
-            {
-              "lap": 33,
-              "duration": 28.123
+              "lap": 3,
+              "duration": 1840.4
             }
           ]
         },
@@ -11454,32 +11327,21 @@
               "stint": 1,
               "compound": "MEDIUM",
               "lap_start": 1,
-              "lap_end": 11,
+              "lap_end": 3,
               "fresh": true
             },
             {
               "stint": 2,
               "compound": "HARD",
-              "lap_start": 12,
-              "lap_end": 34,
-              "fresh": true
-            },
-            {
-              "stint": 3,
-              "compound": "HARD",
-              "lap_start": 35,
-              "lap_end": 57,
+              "lap_start": 4,
+              "lap_end": 53,
               "fresh": true
             }
           ],
           "pits": [
             {
-              "lap": 11,
-              "duration": 28.955
-            },
-            {
-              "lap": 34,
-              "duration": 35.9
+              "lap": 3,
+              "duration": 1846.2
             }
           ]
         },
@@ -11491,34 +11353,34 @@
           "stints": [
             {
               "stint": 1,
-              "compound": "MEDIUM",
+              "compound": "SOFT",
               "lap_start": 1,
-              "lap_end": 11,
+              "lap_end": 3,
               "fresh": true
             },
             {
               "stint": 2,
               "compound": "HARD",
-              "lap_start": 12,
-              "lap_end": 31,
+              "lap_start": 4,
+              "lap_end": 27,
               "fresh": true
             },
             {
               "stint": 3,
-              "compound": "HARD",
-              "lap_start": 32,
-              "lap_end": 56,
+              "compound": "MEDIUM",
+              "lap_start": 28,
+              "lap_end": 53,
               "fresh": true
             }
           ],
           "pits": [
             {
-              "lap": 11,
-              "duration": 28.481
+              "lap": 3,
+              "duration": 1842.7
             },
             {
-              "lap": 31,
-              "duration": 28.551
+              "lap": 27,
+              "duration": 24.57
             }
           ]
         },
@@ -11530,34 +11392,51 @@
           "stints": [
             {
               "stint": 1,
-              "compound": "MEDIUM",
+              "compound": "SOFT",
               "lap_start": 1,
-              "lap_end": 8,
+              "lap_end": 3,
               "fresh": true
             },
             {
               "stint": 2,
-              "compound": "MEDIUM",
-              "lap_start": 9,
-              "lap_end": 24,
-              "fresh": true
-            },
-            {
-              "stint": 3,
               "compound": "HARD",
-              "lap_start": 25,
-              "lap_end": 25,
+              "lap_start": 4,
+              "lap_end": 26,
               "fresh": true
             }
           ],
           "pits": [
             {
-              "lap": 8,
-              "duration": 38.503
+              "lap": 3,
+              "duration": 1842.0
+            }
+          ]
+        },
+        {
+          "driver_number": 22,
+          "code": "TSU",
+          "name": "Tsunoda",
+          "team": "Racing Bulls",
+          "stints": [
+            {
+              "stint": 1,
+              "compound": "HARD",
+              "lap_start": 1,
+              "lap_end": 3,
+              "fresh": true
             },
             {
-              "lap": 24,
-              "duration": 79.012
+              "stint": 2,
+              "compound": "MEDIUM",
+              "lap_start": 4,
+              "lap_end": 53,
+              "fresh": true
+            }
+          ],
+          "pits": [
+            {
+              "lap": 3,
+              "duration": 1840.0
             }
           ]
         },
@@ -11569,34 +11448,34 @@
           "stints": [
             {
               "stint": 1,
-              "compound": "MEDIUM",
+              "compound": "SOFT",
               "lap_start": 1,
-              "lap_end": 11,
+              "lap_end": 3,
               "fresh": true
             },
             {
               "stint": 2,
-              "compound": "HARD",
-              "lap_start": 12,
-              "lap_end": 31,
+              "compound": "MEDIUM",
+              "lap_start": 4,
+              "lap_end": 28,
               "fresh": true
             },
             {
               "stint": 3,
               "compound": "HARD",
-              "lap_start": 32,
-              "lap_end": 57,
+              "lap_start": 29,
+              "lap_end": 53,
               "fresh": true
             }
           ],
           "pits": [
             {
-              "lap": 11,
-              "duration": 28.591
+              "lap": 3,
+              "duration": 1844.1
             },
             {
-              "lap": 31,
-              "duration": 28.29
+              "lap": 28,
+              "duration": 24.933
             }
           ]
         }
